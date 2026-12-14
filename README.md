@@ -8,6 +8,9 @@
 
 *ACS233 group project (Group 3, January 2021) · BEng Mechatronic and Robotic Engineering · The University of Sheffield · repository by **Lau Ling Kei***
 
+<img src="docs/wiring-diagram.svg" alt="Wiring diagram" width="900" />
+<br/><sub>Wiring diagram drawn from the pin assignments in the sketch (resistor values are typical choices)</sub>
+
 </div>
 
 ---
@@ -43,6 +46,8 @@ stateDiagram-v2
 ```
 
 ## Hardware
+
+See the wiring diagram above. Pin map:
 
 | Part | Pin(s) |
 |---|---|
